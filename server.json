@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.serpward/cloaking-checker",
+  "title": "Serpward cloaking checker",
+  "description": "Checks whether a page shows search engines something different from people.",
+  "version": "1.0.0",
+  "websiteUrl": "https://serpward.com/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://serpward.com/mcp/v1/{key}",
+      "variables": {
+        "key": {
+          "description": "Free key. Get one at https://serpward.com/mcp/ - you enter an email address and the key arrives by email.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      }
+    }
+  ]
+}
