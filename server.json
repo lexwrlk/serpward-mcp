@@ -3,7 +3,12 @@
   "name": "com.serpward/cloaking-checker",
   "title": "Serpward cloaking checker",
   "description": "Checks whether a page shows search engines something different from people.",
-  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/lexwrlk/serpward-mcp",
+    "source": "github",
+    "id": "1501081681"
+  },
+  "version": "1.0.1",
   "websiteUrl": "https://serpward.com/mcp/",
   "remotes": [
     {
