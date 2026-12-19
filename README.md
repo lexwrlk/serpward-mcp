@@ -35,6 +35,28 @@ clients that are configured with a file, the entry looks like this:
 }
 ```
 
+Or keep the key out of the address and send it as a header instead. The
+address is then the same for everyone and holds nothing secret, so it is safe
+in a shared config, and the key stays out of server logs and browser history:
+
+```json
+{
+  "mcpServers": {
+    "serpward": {
+      "type": "http",
+      "url": "https://serpward.com/mcp/v1",
+      "headers": {
+        "Authorization": "Bearer YOUR-KEY"
+      }
+    }
+  }
+}
+```
+
+Both ways work the same. Without a key the server still answers `initialize`
+and `tools/list`, so a client can see the tools before you have one; running a
+check is what needs the key.
+
 Then ask in plain words: *"check whether this page is cloaking:
 example.com/offer"*.
 

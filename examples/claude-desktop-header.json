@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "serpward": {
+      "type": "http",
+      "url": "https://serpward.com/mcp/v1",
+      "headers": {
+        "Authorization": "Bearer YOUR-KEY"
+      }
+    }
+  }
+}

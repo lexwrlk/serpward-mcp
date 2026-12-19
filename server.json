@@ -8,19 +8,28 @@
     "source": "github",
     "id": "1501081681"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://serpward.com/mcp/",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://serpward.com/mcp/v1/{key}",
-      "variables": {
-        "key": {
-          "description": "Free key. Get one at https://serpward.com/mcp/ - you enter an email address and the key arrives by email.",
+      "url": "https://serpward.com/mcp/v1",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <key>. Free key: go to https://serpward.com/mcp/ , enter an email address, the key arrives by email.",
           "isRequired": true,
-          "isSecret": true
+          "isSecret": true,
+          "value": "Bearer {key}",
+          "variables": {
+            "key": {
+              "description": "Free Serpward key from https://serpward.com/mcp/",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
         }
-      }
+      ]
     }
   ]
 }
